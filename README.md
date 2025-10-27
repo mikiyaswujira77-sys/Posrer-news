@@ -1,1 +1,1 @@
-# Posrer-news
+# telegram-news-bot
